@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: spring-ai-erudio
+  ai:
+    openai:
+      api-key: ${KILO_API_KEY}
+    model:
+      chat: stepfun/step-3.7-flash:free
